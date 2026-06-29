@@ -1,0 +1,6 @@
+{
+  "name": "Mahmoud Gamal Akl Portfolio",
+  "description": "A luxury, minimalist personal portfolio website and architecture skeleton for Mahmoud Gamal Akl.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

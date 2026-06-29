@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "about": "Executive Profile",
+    "services": "Systems",
+    "projects": "Impact Proofs",
+    "experience": "Career Ledger",
+    "industries": "Sectors",
+    "contact": "Executive Inquiry"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "localTime": "Local Time",
+    "motto": "Designed & Engineered with Absolute Precision",
+    "timezone": "Timezone"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "lang": {
+    "en": "English",
+    "ar": "العربية"
+  },
+  "hero": {
+    "badge": "Growth & Performance Marketing Specialist",
+    "subbadge": "Executive Consultant",
+    "ctaView": "View Projects",
+    "ctaBook": "Book Consultation",
+    "statsClients": "Active Enterprise Clients",
+    "statsROI": "Average Systems ROI",
+    "statsSpend": "Managed Ad Budgets"
+  },
+  "about": {
+    "title": "The Growth Paradigm",
+    "subtitle": "A scientific methodology to customer acquisition.",
+    "p1": "Most marketing endeavors fail not from a lack of creativity, but from a failure of architecture. We treat advertising and digital acquisition as unified feedback loops — applying mathematical cohort analysis, algorithmic bidding, and deep psychological alignment to extract maximum value.",
+    "p2": "Mahmoud Gamal Akl collaborates with executive leadership to transition away from fragile agencies and establish custom, in-house marketing systems with permanent compounding advantages."
+  },
+  "services": {
+    "title": "Engineered Growth Services",
+    "subtitle": "Modular systems designed for institutional performance.",
+    "ctaInquire": "Inquire About Service"
+  },
+  "projects": {
+    "title": "Validated Performance Proofs",
+    "subtitle": "Verifiable mathematical outcomes across elite campaigns.",
+    "badge": "Case Studies",
+    "deliverables": "Core Deliverables"
+  },
+  "experience": {
+    "title": "The Career Ledger",
+    "subtitle": "A structured timeline of operational leadership and budget direction.",
+    "badge": "History"
+  },
+  "industries": {
+    "title": "Sector Capital Allocations",
+    "subtitle": "How we distribute acquisition machinery across global markets.",
+    "description": "Every industry possesses unique cohort behaviors, regulatory constraints, and unit economics. Our systems are custom-tailored to capitalize on these specific dynamics."
+  },
+  "cta": {
+    "title": "Establish Your Growth Infrastructure",
+    "subtitle": "Submit an executive inquiry to audit your current marketing systems and unlock compound acquisition gains.",
+    "name": "Full Name / Title",
+    "company": "Organization Name",
+    "email": "Corporate Email Address",
+    "message": "Scope of Inquiry / Current Ad Spend",
+    "button": "Transmit Executive Inquiry",
+    "sending": "Transmitting...",
+    "success": "Your inquiry has been logged securely. Mahmoud Gamal Akl's office will contact you directly within 24 hours.",
+    "error": "Transmission failed. Please verify fields and retry."
+  },
+  "accessibility": {
+    "backToTop": "Scroll to top"
+  }
+}
